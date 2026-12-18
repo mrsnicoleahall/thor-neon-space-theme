@@ -15,7 +15,7 @@ Every image is original artwork made for this theme. It contains no game or cons
 
 ## Install
 
-1. Download **thor-neon-space-v1.0.zip** from [Releases](../../releases).
+1. Download **thor-neon-space-v1.0.1.zip** from [Releases](../../releases).
 2. Copy it to your device. Leave it zipped: Cocoon imports the .zip itself.
 3. In Cocoon, open **Settings → Personalization → Theme → Import ZIP** and choose the file.
 

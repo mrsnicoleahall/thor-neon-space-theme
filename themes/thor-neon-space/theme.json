@@ -1,8 +1,10 @@
 {
   "name": "Thor Neon Space",
   "author": "mrsnicoleahall",
-  "version": "1.0",
+  "version": "1.0.1",
   "description": "Deep space and neon pink for the AYN Thor's two screens: OLED-dark colours, a wallpaper for each screen and neon folder art for Cocoon's smart folders and 27 platforms.",
+  "credits": "All artwork made for this theme. Lettering in Orbitron and Exo 2 (SIL Open Font License). Theme released under the MIT License.",
+  "website": "https://github.com/mrsnicoleahall/thor-neon-space-theme",
   "theme_mode": "oled",
   "color_scheme": {
     "background_gradient_start": "#06021a",
